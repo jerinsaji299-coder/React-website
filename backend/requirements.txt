@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+email-validator
+python-jose
+pydantic[email]
+sqlalchemy
+databases
+sqlite
